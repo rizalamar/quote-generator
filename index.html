@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Random Quote Generator</title>
+		<link rel="stylesheet" href="./dist/output.css" />
+	</head>
+	<body class="flex items-center justify-center min-h-screen p-4 bg-gray-50">
+		<div class="max-w-4xl mx-auto">
+			<!-- Header -->
+			<header class="mb-12 text-center">
+				<h1 class="mb-4 text-4xl font-bold text-gray-800 md:text-5xl">
+					Random Quote Generator
+				</h1>
+				<p class="text-lg text-gray-600">
+					Get inspired with random quotes about success and wisdom
+				</p>
+			</header>
+
+			<!-- Main Quote Container -->
+			<main class="p-8 mb-8 bg-white shadow-xl rounded-2xl md:p-12">
+				<div class="text-center">
+					<!-- Quote Display -->
+					<div class="mb-8">
+						<div class="mb-4 text-6xl text-gray-300">"</div>
+						<blockquote
+							id="quote-text"
+							class="text-xl md:text-2xl lg:text-3xl font-medium text-gray-800 leading-relaxed mb-6 min-h-[120px] flex items-center justify-center"
+						>
+							Click the button below to get your first quote!
+						</blockquote>
+						<cite
+							id="quote-author"
+							class="text-lg font-semibold text-gray-600"
+						>
+							—
+						</cite>
+					</div>
+
+					<!-- Loading State -->
+					<div id="loading" class="hidden mb-6">
+						<div
+							class="inline-block w-8 h-8 border-b-2 border-blue-600 rounded-full animate-spin"
+						></div>
+						<p class="mt-2 text-gray-600">Loading quote...</p>
+					</div>
+
+					<!-- Error State -->
+					<div
+						id="error"
+						class="hidden p-4 mb-6 border border-red-200 rounded-lg bg-red-50"
+					>
+						<p class="text-red-600">
+							Failed to load quote. Please try again.
+						</p>
+					</div>
+				</div>
+			</main>
+
+			<!-- Action Buttons -->
+			<div class="text-center">
+				<button
+					id="new-quote-btn"
+					class="px-8 py-3 font-semibold text-white transition duration-300 transform bg-blue-600 rounded-full shadow-lg cursor-pointer hover:bg-blue-700 hover:scale-105"
+				>
+					Get New Quote
+				</button>
+
+				<div class="mt-6 space-x-4">
+					<button
+						id="copy-quote-btn"
+						class="px-6 py-2 font-medium text-gray-800 transition duration-300 bg-gray-200 rounded-lg cursor-pointer hover:bg-gray-300"
+						disabled
+					>
+						Copy Quote
+					</button>
+					<button
+						id="share-quote-btn"
+						class="px-6 py-2 font-medium text-gray-800 transition duration-300 bg-gray-200 rounded-lg cursor-pointer hover:bg-gray-300"
+						disabled
+					>
+						Share Quote
+					</button>
+				</div>
+			</div>
+
+			<!-- Footer -->
+			<footer class="mt-12 text-center text-gray-500">
+				<p>API powered by API Ninjas</p>
+			</footer>
+		</div>
+
+		<!-- Scripts -->
+		<script type="module" src="./js/index.js"></script>
+	</body>
+</html>
